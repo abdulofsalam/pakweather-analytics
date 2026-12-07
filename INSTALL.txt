@@ -1,9 +1,0 @@
-PAKWEATHER ANALYTICS — UI UPGRADE
-1. Stop Streamlit in your VS Code terminal with Ctrl+C.
-2. Back up app.py and .streamlit/config.toml in your existing project.
-3. Copy the new app.py over the original app.py.
-4. Copy .streamlit/config.toml over the original .streamlit/config.toml (create the folder if absent).
-5. Restart: .\.venv\Scripts\python.exe -m streamlit run app.py
-No extra packages. Keep your existing data/ folder and all ETL Python files.
-Do not rerun ETL simply to apply the new design. Select Real weather (ERA5) to view existing real data.
-The UI uses Streamlit CSS selectors, which can vary by Streamlit version.
