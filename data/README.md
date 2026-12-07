@@ -1,0 +1,1 @@
+Run `python pipeline.py` to generate the real weather.db, weather.csv, quality_report.json and rejected.csv. Demo data is stored separately under data/demo and excluded from Git. No real data has been bundled with the source code.

@@ -1,0 +1,28 @@
+{
+  "raw_hourly_rows": 219120,
+  "raw_missing_by_variable": {
+    "temperature_2m": 0,
+    "relative_humidity_2m": 0,
+    "precipitation": 0,
+    "wind_speed_10m": 0
+  },
+  "invalid_hourly_keys": 0,
+  "exact_hourly_duplicates_removed": 0,
+  "conflicting_hourly_rows_removed": 0,
+  "invalid_hourly_values": {
+    "temperature_2m": 0,
+    "relative_humidity_2m": 0,
+    "precipitation": 0,
+    "wind_speed_10m": 0
+  },
+  "expected_daily_rows": 9130,
+  "incomplete_daily_rows": 0,
+  "source": "Open-Meteo / ERA5 historical reanalysis",
+  "demo": false,
+  "start": "2021-01-01",
+  "end": "2025-12-31",
+  "valid_daily_rows": 9130,
+  "rejected_daily_rows": 0,
+  "coverage_pct": 100.0,
+  "generated_at": "2026-12-07T08:06:13.184518+00:00"
+}
